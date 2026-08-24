@@ -1,11 +1,3 @@
-/*
- * Q9: Dynamic Array Allocation with malloc() and free()
- * -------------------------------------------------------
- * Asks the user for the size of an integer array at runtime,
- * dynamically allocates memory using malloc(), fills the array with
- * the squares of indices, prints the values, and releases the
- * memory using free().
- */
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -34,16 +26,16 @@ int main(void) {
         arr[i] = i * i;
     }
 
-    /* Print the values */
+    
     printf("Array contents (index^2):\n");
     for (int i = 0; i < n; i++) {
         printf("arr[%d] = %d\n", i, arr[i]);
     }
 
-    /* Release the allocated memory */
+    
     free(arr);
-    arr = NULL;   /* avoid dangling pointer */
-
+    arr = NULL;   
+    
     printf("\nMemory freed successfully.\n");
     return 0;
 }

@@ -1,14 +1,3 @@
-/*
- * Q8: Matrix Addition and Transpose (3x3)
- * -----------------------------------------
- * Takes two 3x3 matrices as input, computes their addition and
- * transpose, and displays the results.
- *
- * Challenge: Uses a single pointer (int *ptr) to traverse the 2D
- * array in a nested loop, proving that 2D arrays are stored in
- * contiguous row-major order in memory.
- */
-
 #include <stdio.h>
 
 #define ROWS 3
@@ -40,8 +29,7 @@ void addMatrices(int a[ROWS][COLS], int b[ROWS][COLS], int result[ROWS][COLS]) {
     }
 }
 
-/* Transpose only makes structural sense for a square matrix here
- * since ROWS == COLS; result[j][i] = original[i][j] */
+
 void transposeMatrix(int mat[ROWS][COLS], int result[COLS][ROWS]) {
     for (int i = 0; i < ROWS; i++) {
         for (int j = 0; j < COLS; j++) {
@@ -50,8 +38,7 @@ void transposeMatrix(int mat[ROWS][COLS], int result[COLS][ROWS]) {
     }
 }
 
-/* Traverses a 2D array using a single pointer and pointer arithmetic,
- * proving 2D arrays are stored contiguously in row-major order. */
+
 void traverseWithPointer(int mat[ROWS][COLS]) {
     int *ptr = &mat[0][0];   /* points to the very first element */
 

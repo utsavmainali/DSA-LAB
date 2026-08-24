@@ -20,7 +20,7 @@ int main(void) {
 
     printf("Enter %d integers:\n", n);
     for (int i = 0; i < n; i++) {
-        scanf("%d", (arr + i));   /* equivalent to &arr[i] */
+        scanf("%d", (arr + i));  
     }
 
     printf("Enter key element to search: ");
@@ -28,8 +28,8 @@ int main(void) {
 
     printf("Positions where %d was found: ", key);
     for (int i = 0; i < n; i++) {
-        if (*(arr + i) == key) {   /* pointer arithmetic instead of arr[i] */
-            printf("%d ", i);      /* 0-based index */
+        if (*(arr + i) == key) {   
+            printf("%d ", i);     
             found = 1;
         }
     }

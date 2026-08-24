@@ -1,11 +1,4 @@
-/*
- * Q12: Student Structure - Highest Percentage
- * -----------------------------------------------
- * Defines struct Student with roll_no, name, and marks in 5
- * subjects. Accepts data for n students, calculates each student's
- * percentage, and displays the details of the student with the
- * highest percentage.
- */
+
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -24,7 +17,7 @@ float calculatePercentage(float marks[NUM_SUBJECTS]) {
     for (int i = 0; i < NUM_SUBJECTS; i++) {
         total += marks[i];
     }
-    /* Assuming each subject is out of 100 marks */
+    
     return (total / (NUM_SUBJECTS * 100)) * 100;
 }
 
@@ -63,7 +56,7 @@ int main(void) {
         students[i].percentage = calculatePercentage(students[i].marks);
     }
 
-    /* Find student with highest percentage */
+    
     int topIndex = 0;
     for (int i = 1; i < n; i++) {
         if (students[i].percentage > students[topIndex].percentage) {

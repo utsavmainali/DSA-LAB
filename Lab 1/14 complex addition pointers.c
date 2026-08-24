@@ -1,13 +1,3 @@
-/*
- * Q14: Complex Number Addition using Pointers to Structures
- * ---------------------------------------------------------------
- * Defines struct Complex (real and imaginary parts). The function
- * addComplex(struct Complex *c1, struct Complex *c2, struct Complex
- * *result) uses pointers to modify the result structure directly.
- * main() declares two complex numbers, passes their addresses to
- * the function, and displays the sum.
- */
-
 #include <stdio.h>
 
 struct Complex {
@@ -15,8 +5,6 @@ struct Complex {
     float imag;
 };
 
-/* Adds c1 and c2 (via pointers) and stores the sum in *result
- * (also via pointer), so no value is returned or copied. */
 void addComplex(struct Complex *c1, struct Complex *c2, struct Complex *result) {
     result->real = c1->real + c2->real;
     result->imag = c1->imag + c2->imag;
@@ -45,7 +33,7 @@ int main(void) {
     printComplex(&c1);
     printf("Second complex number: ");
     printComplex(&c2);
-    printf("Sum                  : ");
+    printf("Sum : ");
     printComplex(&result);
 
     return 0;

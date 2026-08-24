@@ -1,11 +1,4 @@
-/*
- * Q13: Nested Structures - Employee with Embedded Date
- * ---------------------------------------------------------
- * Defines struct Date (day, month, year) embedded inside struct
- * Employee (emp_id, name, salary, and a Date of birth). Inputs data
- * for 5 employees and displays details of employees born in a
- * specific year (e.g., 2000).
- */
+
 
 #include <stdio.h>
 
@@ -21,7 +14,7 @@ struct Employee {
     int emp_id;
     char name[50];
     float salary;
-    struct Date dob;   /* embedded structure: date of birth */
+    struct Date dob;   
 };
 
 int main(void) {
